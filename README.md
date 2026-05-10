@@ -1,21 +1,26 @@
-# Automation Scripts
+# 🛠 Dev Tools & Automations
 
-A collection of Python scripts that automate daily repetitive tasks.  
-Each script is simple, modular, and beginner-friendly.
-
----
+A collection of Python scripts that automate my dev workflow. Each script is simple, modular, and beginner-friendly.
 
 ## 🧰 Scripts Included
-- ✅ File Organizer – sorts files into folders by type  
-- ✅ Folder Cleaner – deletes empty folders  
-- ✅ Image Renamer – renames images in bulk  
-- ✅ Data Extractor – extracts info from PDFs or CSVs
 
----
+| Script | What it does |
+|--------|--------------|
+| `setup.py` | Sets up a new Python project in one command |
 
 ## 🚀 How to Use
+
+Each script is standalone. Navigate to the repo and run:
+    
 ``` bash
-$ git clone https://github.com/Hash-PJ/automation-scripts.git
-$ cd automation-scripts
+$ git clone https://github.com/Hash-PJ/dev-tools.git
+$ cd dev-tools
 $ python script_name.py 
 ```
+
+## 💻 Requirements
+Python 3.6+
+
+## 📄 License
+MIT
+---
